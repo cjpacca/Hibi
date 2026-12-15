@@ -1,0 +1,21 @@
+# Do not commit large binaries into Git history — upload them as GitHub Release assets instead
+*.AppImage
+*.exe
+*.msi
+*.deb
+*.dmg
+*.apk
+*.aab
+*.zip
+
+# Local databases & user data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+
+# OS clutter
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
